@@ -1,10 +1,10 @@
 {
-  "version": "0.8.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.8.0.apk",
-  "sha256": "e800f06663bcfbdb553cdf8619528c14b28636e8d89405a182ce18f3147cf1be",
-  "notes": "Первые дела Мамея: найти жучок, прочистить дымоход, растопить печку и поднять крышку подвала.",
+  "version": "0.8.1",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.8.1.apk",
+  "sha256": "4f17ba7740547b8c909eeafbb29d8fb8d24f82b519ed9cb9775521474640bb25",
+  "notes": "Стулья стоят у столов, у печек закрытые дверцы поддувала, огонь виден только в топке.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.8.0-windows.zip",
-    "sha256": "d73bda9c7237003a00310978d29357ea4447adb5c8ba83a683559ae6eef4a047"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.8.1-windows.zip",
+    "sha256": "79804f79bc2a88763712c99ff92bf081a9295c46fbe77393a6bacc5ec1a630c8"
   }
 }
