@@ -1,10 +1,10 @@
 {
-  "version": "0.9.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.9.0.apk",
-  "sha256": "8c1d73a1b751198938dd576b45b55c05dae14dcb993cd40062b20850067f7150",
-  "notes": "Жучок светит туда, куда смотришь, и вверх. Спички видно только со стола. Топить можно только ночью, плита и печка отдельно. Зимой темнеет рано, под кроватью можно поспать. На кухне ночью что-то страшное.",
+  "version": "0.10.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.10.0.apk",
+  "sha256": "421b3d47cef86b100e361b4a3ffc5c6792111a6c472d9416e5986241e84bda75",
+  "notes": "Зима за окнами и занавески. Дверь в сени и чулан открываются верёвкой, крышка чердака под соломой. Снег, клейстер, обои и ключик от шкафчика.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.9.0-windows.zip",
-    "sha256": "0b2c2610c97042af5c8e88da57ab27880443eed7ce43dace45c4d9cde481027f"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.10.0-windows.zip",
+    "sha256": "6a923807d4e4e92d471387728bd9351aabdc669b4f121fc866acb02e965341ee"
   }
 }
