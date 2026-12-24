@@ -1,10 +1,10 @@
 {
-  "version": "0.10.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.10.0.apk",
-  "sha256": "421b3d47cef86b100e361b4a3ffc5c6792111a6c472d9416e5986241e84bda75",
-  "notes": "Зима за окнами и занавески. Дверь в сени и чулан открываются верёвкой, крышка чердака под соломой. Снег, клейстер, обои и ключик от шкафчика.",
+  "version": "0.11.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.11.0.apk",
+  "sha256": "10d045194c514744614ce2dd1efe0abae03281a9f18abf1a644421b506ed4a1f",
+  "notes": "Кнопка «Залезть» без прыжка, из тумбочки больше не застрять, дверцы печек, лампа, драники и чай",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.10.0-windows.zip",
-    "sha256": "6a923807d4e4e92d471387728bd9351aabdc669b4f121fc866acb02e965341ee"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.11.0-windows.zip",
+    "sha256": "a35863f376a9ef2e4a8db226ecfe77c473ff8412355058bb0a7528716a2ec224"
   }
 }
