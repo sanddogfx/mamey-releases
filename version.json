@@ -1,10 +1,10 @@
 {
-  "version": "0.7.1",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.7.1.apk",
-  "sha256": "eb82f88ccfeee22fde271d0fc0a7aef45d583a3b860e883651895326b2c5f323",
-  "notes": "Мамей начинает под кроватью. Шкаф, столы, тумбочки, часы и крышка подвала открываются.",
+  "version": "0.7.2",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.7.2.apk",
+  "sha256": "83b4098ec7decbb35a3ffb68b7c957410a4a7243874e0c43fc4dcf3fb8e7a9b4",
+  "notes": "Дверь на кухню, чердак и подвал с лестницей открываются. Печки, вторые рамы, паутина. Ночь темнее, Мамей меньше.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.7.1-windows.zip",
-    "sha256": "a0eae66c84f47e4fee1509a460e42a45d36226df37c5caf0447246136c3724af"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.7.2-windows.zip",
+    "sha256": "c2c266d7bc6a2d8d902c784e0f19d32055696f7258995e9df24e2a8291842046"
   }
 }
