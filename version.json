@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.4.apk",
-  "sha256": "e9daca70682f1ca42de2e9b970b32b9d13caf3e9d873cfff8bb5ef22e16dc59d",
-  "notes": "Мамей стал маленьким и умеет забираться на мебель."
+  "version": "0.4.1",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.4.1.apk",
+  "sha256": "dacbafac7f4ad3396f57d094a0d942e381b7358fcf24e61f82ae515bb2f1a6dd",
+  "notes": "Та же игра, но сборка легче для телефона."
 }
