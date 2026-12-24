@@ -1,6 +1,6 @@
 {
-  "version": "0.6.2",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.6.2.apk",
-  "sha256": "2b5c3a49e9f0f74737b07ae3cbadc14cffe0fd5146f449f619592c9e2895c8ea",
-  "notes": "Игра стала намного легче для телефона, прыжок тише."
+  "version": "0.7",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.7.apk",
+  "sha256": "fe45dcdf9d84d4132a5bbf4ec278b1ed1145e3f4e6fc3147db80c44f227644c5",
+  "notes": "Дом теперь рисованный, а у Мамея новое лицо."
 }
