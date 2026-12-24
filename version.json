@@ -1,10 +1,10 @@
 {
-  "version": "0.7.2",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.7.2.apk",
-  "sha256": "83b4098ec7decbb35a3ffb68b7c957410a4a7243874e0c43fc4dcf3fb8e7a9b4",
-  "notes": "Дверь на кухню, чердак и подвал с лестницей открываются. Печки, вторые рамы, паутина. Ночь темнее, Мамей меньше.",
+  "version": "0.8.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.8.0.apk",
+  "sha256": "e800f06663bcfbdb553cdf8619528c14b28636e8d89405a182ce18f3147cf1be",
+  "notes": "Первые дела Мамея: найти жучок, прочистить дымоход, растопить печку и поднять крышку подвала.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.7.2-windows.zip",
-    "sha256": "c2c266d7bc6a2d8d902c784e0f19d32055696f7258995e9df24e2a8291842046"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.8.0-windows.zip",
+    "sha256": "d73bda9c7237003a00310978d29357ea4447adb5c8ba83a683559ae6eef4a047"
   }
 }
