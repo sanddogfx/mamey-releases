@@ -1,10 +1,10 @@
 {
-  "version": "0.12.1",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.12.1.apk",
-  "sha256": "442e07c79e765cbee72d2330fbd533df91f4e0c04b465099a0797d5e4d00864b",
-  "notes": "Исправлен тупик: если открыть дверь в сени раньше крышки чердака, через дымоход по-прежнему можно вернуться на чердак.",
+  "version": "0.13.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.13.0.apk",
+  "sha256": "3ed631c0ac45b9e7598ab561a568bc2d8a07a6e08c832050417a94d0b2a92b86",
+  "notes": "Дверь из сеней на кухню открывается утюгом на верёвке: петля с лестницы, груз с чердака. На дверях в сенях подъёмные клямки.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.12.1-windows.zip",
-    "sha256": "e159727a2ce46820f3865736505c7da940faa47daef571a3087ce579ac5ec2d8"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.13.0-windows.zip",
+    "sha256": "87047201a7df0fcaeddd93262cadcda1bfc9fd3ef6cfdf0e5b56fef925a297b1"
   }
 }
