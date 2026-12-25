@@ -1,10 +1,10 @@
 {
-  "version": "0.20.3",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.20.3.apk",
-  "sha256": "4e03790ed7e26b388d05fb93598b3089f3f65d2748dfe837141a6ddf55583b4e",
-  "notes": "Ночь стала светлее: луна плывёт после каждого дела, лучи идут через комнаты. Улитка видна на окне. Жучок теперь лежит в тумбочке под радиолой. Над нужными вещами кружат пылинки.",
+  "version": "0.20.4",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.20.4.apk",
+  "sha256": "1f69a58f173b801108b19bcbf51b3d40a490f88d1a0896669e2b7c22860626ac",
+  "notes": "Свет можно крутить самому: Меню, Для разработчика, Крутить свет. Сторона по кругу, высота, сила лучей, утро, день, вечер и ночь. Понравилось: нажми Запомнить.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.20.3-windows.zip",
-    "sha256": "f04881b76f358b45aee237dc56a664e78403c1f494706aa34646a378c630c89e"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.20.4-windows.zip",
+    "sha256": "82d484f51cf94fee8bb0dd4f2c2572d32f8d5ac8c3eff77716eef85262b95fda"
   }
 }
