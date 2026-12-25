@@ -1,10 +1,10 @@
 {
-  "version": "0.17.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.17.0.apk",
-  "sha256": "12538b2ae5ef9f554e95acb6c796fb4c9d32512dcf33a4efb010468e56d4afda",
-  "notes": "Кухня настоящего размера, все окна одинаковые. Стулья с утопленной кожей, кухонный стол мягче, у холодильника серебристая планка.",
+  "version": "0.17.1",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.17.1.apk",
+  "sha256": "3bc3cea6121f9576c9af019c734e32b8d1aa2202581f6d9fc22f867cfda34cc5",
+  "notes": "Новые окна: мороз на стекле, размытая улица, белые занавески и кружево.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.17.0-windows.zip",
-    "sha256": "4d9163e9b5b387f5cb6797ef5015531d0855acd56fb52027155765c8b107dd09"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.17.1-windows.zip",
+    "sha256": "3215a179381de7cfe194b2c39f67736ab381d912816d464df5ee2585c6e247e1"
   }
 }
