@@ -1,10 +1,10 @@
 {
-  "version": "0.19.1",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.19.1.apk",
-  "sha256": "3c1919289366c5b66c157ed2ae66aaa42755a66f1b2e0302d36bf538e8d790f1",
-  "notes": "Печка в розовой комнате: топка приотворена с начала игры, открываются все три дверцы, к ней можно подойти сразу.",
+  "version": "0.20.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.20.0.apk",
+  "sha256": "d9d1c8198d14468760bf0bfad75ca47b2d00f8482aa0d5998ceb5da53e4dede1",
+  "notes": "Новая первая ночь: Мамей появляется у печки и сам себе топит. Узелок с вещами, большие вещи он тащит в лапах, жучок гаснет и его надо поджимать, луна ведёт к делам. Игра начнётся заново.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.19.1-windows.zip",
-    "sha256": "b8d99df3ae701b394b30cbf6be2dbe22df3bf3e45bd648e3c7d1b25c14bdfebc"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.20.0-windows.zip",
+    "sha256": "b8183b72d7ddc52b4f4d6ff7723c471ccddf8ef1ecc95c322b2860019aec37a6"
   }
 }
