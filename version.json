@@ -1,10 +1,10 @@
 {
-  "version": "0.14.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.14.0.apk",
-  "sha256": "83bfc58a616031d66d28d42c9fc8ed8d053ac23089ae12445cfe195745275b88",
-  "notes": "Под кроватью больше не тормозит. Дверь в чулан сразу приоткрыта, верёвка лежит там. Дверь на кухню открывается петлёй изнутри. Новые предметы с обводкой.",
+  "version": "0.15.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.15.0.apk",
+  "sha256": "72900f3ce8bd533a04aa0d539b52c1e2ea77966aa4da4a72317c3fffa2c96fbf",
+  "notes": "Лёд в ведре вместо снега, половик над погребом, новый потолок и крашеный пол. Музыка днём и ночью разная, мычания и лишнего треска дров больше нет. В меню есть проверка обновлений.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.14.0-windows.zip",
-    "sha256": "80858d4f55e4dfd7544a790c16131de19a221904e66b10167e1ef88244568b66"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.15.0-windows.zip",
+    "sha256": "51e2f823ed20a9b4ca64715f11c16d6b04a3a0ba4a5b39780fb43c9777225e06"
   }
 }
