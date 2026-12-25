@@ -1,10 +1,10 @@
 {
-  "version": "0.15.1",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.15.1.apk",
-  "sha256": "8c833388204cfb02ed17861ef2b4dc69ceacb00091573e49c54b2be607fa2228",
-  "notes": "Дверцы больше не заносят Мамея внутрь тумбочки. Кухонный стол белый, с клеёнкой. Вернулись цвета красного радио и кухонных часов.",
+  "version": "0.16.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.16.0.apk",
+  "sha256": "77c054c4ce7758bfdd6933808e3ebb7a8ccf0cc79a54b927c53d0510d7b674af",
+  "notes": "Новый дневной свет: солнце с лучами и пылинками, тени в углах и под мебелью. Предметы без обводки. Крышка кухонного стола уже, стулья поправлены, перед печками жесть.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.15.1-windows.zip",
-    "sha256": "10ad28976c3315a918f68d57442e435592196e16a05f9a65f5738d96c43a36fc"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.16.0-windows.zip",
+    "sha256": "a10dbbfa160430fa1deb55a0b3dc3c573ce7e1644c38175e0167538748e79e77"
   }
 }
