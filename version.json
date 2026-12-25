@@ -1,10 +1,10 @@
 {
-  "version": "0.19.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.19.0.apk",
-  "sha256": "6949ac7b9641713d099fe633de8fc31e2b06923acf507b8030a843d0db696ee5",
-  "notes": "Новое начало, вторая часть: крышка на чердаке приоткрыта, в чулане нужна лампа, сквозняк показывает погреб, часы заводятся гирькой.",
+  "version": "0.19.1",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.19.1.apk",
+  "sha256": "3c1919289366c5b66c157ed2ae66aaa42755a66f1b2e0302d36bf538e8d790f1",
+  "notes": "Печка в розовой комнате: топка приотворена с начала игры, открываются все три дверцы, к ней можно подойти сразу.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.19.0-windows.zip",
-    "sha256": "a772daa79002c61a6de9d6de914fd2f9c1418dbea180322d5a6fbec10a946269"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.19.1-windows.zip",
+    "sha256": "b8d99df3ae701b394b30cbf6be2dbe22df3bf3e45bd648e3c7d1b25c14bdfebc"
   }
 }
