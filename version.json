@@ -1,10 +1,10 @@
 {
-  "version": "0.17.1",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.17.1.apk",
-  "sha256": "3bc3cea6121f9576c9af019c734e32b8d1aa2202581f6d9fc22f867cfda34cc5",
-  "notes": "Новые окна: мороз на стекле, размытая улица, белые занавески и кружево.",
+  "version": "0.17.2",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.17.2.apk",
+  "sha256": "fdbebb0294be79d30fa4ce0bf22486817d567a104e0afee3e4882783aa10b953",
+  "notes": "Свет по настоящим сторонам света: солнце идёт через зелёную и розовую комнаты, луна ночью светит в кухню. В доме напротив горят окна, день на кухне светлее.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.17.1-windows.zip",
-    "sha256": "3215a179381de7cfe194b2c39f67736ab381d912816d464df5ee2585c6e247e1"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.17.2-windows.zip",
+    "sha256": "650457e533c5ca185afdae1a2667e213671cb9661e5889e52d90d872e92c2c59"
   }
 }
