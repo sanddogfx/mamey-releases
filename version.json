@@ -1,10 +1,10 @@
 {
-  "version": "0.16.1",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.16.1.apk",
-  "sha256": "293824c605479c2359ef9bcb654d3a5ac572660d570af7ef015ae6f1eb884e8a",
-  "notes": "Плинтусы в комнатах, новая занавеска над плитой, кружево на окнах.",
+  "version": "0.16.2",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.16.2.apk",
+  "sha256": "1148e170220acb0070546945202bdf53c9e00ac917f3c38924b4ecf4c107d7dd",
+  "notes": "Шторку между комнатами теперь надо сдвинуть, сквозь неё Мамей больше не проходит.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.16.1-windows.zip",
-    "sha256": "e5e6ee9129334f012ecc50c03c1746826f94d08ae522d7a64234dcd209b85362"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.16.2-windows.zip",
+    "sha256": "2a0d4fb10727e6ba0afdd03341f1c3583abaca7bb247b2a14582f7d58dc64c1e"
   }
 }
