@@ -1,10 +1,10 @@
 {
-  "version": "0.20.1",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.20.1.apk",
-  "sha256": "0eca266b789ce82c4caa0c101b3eb1418eee51cbb1809a6d692bc5baf9e341f8",
-  "notes": "Двери печки и кухни открываются. Улитка на печке, луна поднимается, пока Мамей в трубе. Ничего не таскается: полено и кочерга лежат в узелке. Новый стол, новые печки, новый вид комнат.",
+  "version": "0.20.2",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.20.2.apk",
+  "sha256": "6be7a5b850ea5327c0ce8979a22ad21408e32aa0296a322a061cf40b82799870",
+  "notes": "Настройки графики в меню: низкая, средняя, высокая. Комнаты за стенами больше не рисуются. Проверка скорости показывает видеокарту и процессор отдельно.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.20.1-windows.zip",
-    "sha256": "7e2bc9b5be792d1e494a4a3106946937eef2d02e3202a9ef1f5926a1b59361fe"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.20.2-windows.zip",
+    "sha256": "5cb41185dd59f11ebe219aa5052f3fadab57e8dcb21e02b0d6be4bdd05f76647"
   }
 }
