@@ -1,10 +1,10 @@
 {
-  "version": "0.16.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.16.0.apk",
-  "sha256": "77c054c4ce7758bfdd6933808e3ebb7a8ccf0cc79a54b927c53d0510d7b674af",
-  "notes": "Новый дневной свет: солнце с лучами и пылинками, тени в углах и под мебелью. Предметы без обводки. Крышка кухонного стола уже, стулья поправлены, перед печками жесть.",
+  "version": "0.16.1",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.16.1.apk",
+  "sha256": "293824c605479c2359ef9bcb654d3a5ac572660d570af7ef015ae6f1eb884e8a",
+  "notes": "Плинтусы в комнатах, новая занавеска над плитой, кружево на окнах.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.16.0-windows.zip",
-    "sha256": "a10dbbfa160430fa1deb55a0b3dc3c573ce7e1644c38175e0167538748e79e77"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.16.1-windows.zip",
+    "sha256": "e5e6ee9129334f012ecc50c03c1746826f94d08ae522d7a64234dcd209b85362"
   }
 }
