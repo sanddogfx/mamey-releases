@@ -1,10 +1,10 @@
 {
-  "version": "0.20.2",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.20.2.apk",
-  "sha256": "6be7a5b850ea5327c0ce8979a22ad21408e32aa0296a322a061cf40b82799870",
-  "notes": "Настройки графики в меню: низкая, средняя, высокая. Комнаты за стенами больше не рисуются. Проверка скорости показывает видеокарту и процессор отдельно.",
+  "version": "0.20.3",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.20.3.apk",
+  "sha256": "4e03790ed7e26b388d05fb93598b3089f3f65d2748dfe837141a6ddf55583b4e",
+  "notes": "Ночь стала светлее: луна плывёт после каждого дела, лучи идут через комнаты. Улитка видна на окне. Жучок теперь лежит в тумбочке под радиолой. Над нужными вещами кружат пылинки.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.20.2-windows.zip",
-    "sha256": "5cb41185dd59f11ebe219aa5052f3fadab57e8dcb21e02b0d6be4bdd05f76647"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.20.3-windows.zip",
+    "sha256": "f04881b76f358b45aee237dc56a664e78403c1f494706aa34646a378c630c89e"
   }
 }
