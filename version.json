@@ -1,10 +1,10 @@
 {
-  "version": "0.16.2",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.16.2.apk",
-  "sha256": "1148e170220acb0070546945202bdf53c9e00ac917f3c38924b4ecf4c107d7dd",
-  "notes": "Шторку между комнатами теперь надо сдвинуть, сквозь неё Мамей больше не проходит.",
+  "version": "0.16.3",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.16.3.apk",
+  "sha256": "c3360ffc2332c500a57e53ed9e81d235772c2b844cc7004ca34f2f279c9eb856",
+  "notes": "На кухне рядом с часами стоит холодильник «Иней М», дверь открывается.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.16.2-windows.zip",
-    "sha256": "2a0d4fb10727e6ba0afdd03341f1c3583abaca7bb247b2a14582f7d58dc64c1e"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.16.3-windows.zip",
+    "sha256": "7f0a93455b288f513a959ad1e169191c146637a75860359e70d016eb2112c979"
   }
 }
