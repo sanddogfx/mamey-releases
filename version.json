@@ -1,10 +1,10 @@
 {
-  "version": "0.20.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.20.0.apk",
-  "sha256": "d9d1c8198d14468760bf0bfad75ca47b2d00f8482aa0d5998ceb5da53e4dede1",
-  "notes": "Новая первая ночь: Мамей появляется у печки и сам себе топит. Узелок с вещами, большие вещи он тащит в лапах, жучок гаснет и его надо поджимать, луна ведёт к делам. Игра начнётся заново.",
+  "version": "0.20.1",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.20.1.apk",
+  "sha256": "0eca266b789ce82c4caa0c101b3eb1418eee51cbb1809a6d692bc5baf9e341f8",
+  "notes": "Двери печки и кухни открываются. Улитка на печке, луна поднимается, пока Мамей в трубе. Ничего не таскается: полено и кочерга лежат в узелке. Новый стол, новые печки, новый вид комнат.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.20.0-windows.zip",
-    "sha256": "b8183b72d7ddc52b4f4d6ff7723c471ccddf8ef1ecc95c322b2860019aec37a6"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.20.1-windows.zip",
+    "sha256": "7e2bc9b5be792d1e494a4a3106946937eef2d02e3202a9ef1f5926a1b59361fe"
   }
 }
