@@ -1,10 +1,10 @@
 {
-  "version": "0.16.3",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.16.3.apk",
-  "sha256": "c3360ffc2332c500a57e53ed9e81d235772c2b844cc7004ca34f2f279c9eb856",
-  "notes": "На кухне рядом с часами стоит холодильник «Иней М», дверь открывается.",
+  "version": "0.16.4",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.16.4.apk",
+  "sha256": "2b27c28f227044c6e9cfecd8ba81fe44c907509074c27461b90202d1053f2606",
+  "notes": "Стулья с чёрной кожей стоят в розовой комнате, на кухне две табуретки. Кухонный стол и клеёнка переделаны.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.16.3-windows.zip",
-    "sha256": "7f0a93455b288f513a959ad1e169191c146637a75860359e70d016eb2112c979"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.16.4-windows.zip",
+    "sha256": "57a749b95778e795b87b6cc1684c0f94851ebb38aa7be2b0fce6744b16196f5e"
   }
 }
