@@ -1,10 +1,10 @@
 {
-  "version": "0.12.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.12.0.apk",
-  "sha256": "13a2026419e9f6ea9c75bf9854d743b59cf3b8fd0880b6a4f5de0c7a11763936",
-  "notes": "Правки после игры: лезет на мебель сам, жучок переключается на узкий и широкий луч, керосинка в чулане, верёвка в погребе, видно палку на чердаке, драники греются в духовке, топка в комнатах открывается одной кнопкой.",
+  "version": "0.12.1",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.12.1.apk",
+  "sha256": "442e07c79e765cbee72d2330fbd533df91f4e0c04b465099a0797d5e4d00864b",
+  "notes": "Исправлен тупик: если открыть дверь в сени раньше крышки чердака, через дымоход по-прежнему можно вернуться на чердак.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.12.0-windows.zip",
-    "sha256": "4c234c943e8c5cde9ebc4a7366aae9a240f8acbef6c969d29626191637fc2c8e"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.12.1-windows.zip",
+    "sha256": "e159727a2ce46820f3865736505c7da940faa47daef571a3087ce579ac5ec2d8"
   }
 }
