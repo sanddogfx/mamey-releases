@@ -1,10 +1,10 @@
 {
-  "version": "0.13.1",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.13.1.apk",
-  "sha256": "70e830584c1148756330a30fdac33081883fd86954f9157da550aae91b352069",
-  "notes": "Убран невидимый короб над крышкой подвала. В чулане слева ящик с салом, над ним полки, кухонный стол с коричневой крышкой.",
+  "version": "0.14.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.14.0.apk",
+  "sha256": "83bfc58a616031d66d28d42c9fc8ed8d053ac23089ae12445cfe195745275b88",
+  "notes": "Под кроватью больше не тормозит. Дверь в чулан сразу приоткрыта, верёвка лежит там. Дверь на кухню открывается петлёй изнутри. Новые предметы с обводкой.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.13.1-windows.zip",
-    "sha256": "4660f5900f48e0e52e35d707158f866ca79ab444a70d0fa94af16ec61af25a57"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.14.0-windows.zip",
+    "sha256": "80858d4f55e4dfd7544a790c16131de19a221904e66b10167e1ef88244568b66"
   }
 }
