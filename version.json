@@ -1,10 +1,10 @@
 {
-  "version": "0.26.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.26.0.apk",
-  "sha256": "e5a94357a49e9f2c3c531bf0546d3648503afcef323a4dcb5b32232b0ebf676a",
-  "notes": "Дрова, газету, тетрадь, клубок, кочергу, крыло и полено на кухне можно осмотреть всегда. Ящики открываются только со стола или с табуретки. Жучка не видно, пока не откроешь тумбочку. Шторки открываются всегда. Кнопки появляются только вплотную.",
+  "version": "0.27.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.27.0.apk",
+  "sha256": "a74a8197abd8723bb4c7b4fcccf4263d913e0bdf550e12456134c7a2628dcc52",
+  "notes": "Со стола открываются только ящики, дверцы только с пола. Газету можно осмотреть у нижней полки этажерки, тетрадь только у верхней. Ящик под радиолой больше не открывается.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.26.0-windows.zip",
-    "sha256": "5bf897143d2269a2a116c4bc90445f0b1447b169fd71554936634eb1dadd79ba"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.27.0-windows.zip",
+    "sha256": "12274700ea4a985c210fe2d53b92568c3ca01f4791fc6386289237a64e9875b7"
   }
 }
