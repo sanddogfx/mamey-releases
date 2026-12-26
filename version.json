@@ -1,10 +1,10 @@
 {
-  "version": "0.29.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.29.0.apk",
-  "sha256": "61102e5ab5c7ad2f2b1c2ee9250f388b9e0fcd4a8ccc88d035a14f0ccfcaef99",
-  "notes": "Жучок всегда светит туда, куда смотрит Мамей. Окна над стульями в зелёной комнате всегда открыты. У печки на кухне стоят ведро и лопатка для сажи. Звёздочки теперь и над канистрой, и над клубком.",
+  "version": "0.30.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.30.0.apk",
+  "sha256": "62272b6fe43d2637e668b3fd39295eea60d1b61f28ccc21703e53b01220f967c",
+  "notes": "На столах одна кнопка, у ближайшего. Печку можно пробовать растопить сколько угодно раз. Пачка газет лежит на полке, кочерга прислонена к печке, стул в зелёной комнате снова за столом. Окно над столом открывается только со стола.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.29.0-windows.zip",
-    "sha256": "cb30ec77100dbfd3bb03825751d02819c3d583383978dd5b48c1625ae7163469"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.30.0-windows.zip",
+    "sha256": "62e5786fa8933bc19d2a0f594ddcc12474918cf70b6363aaa8839484deae383b"
   }
 }
