@@ -1,10 +1,10 @@
 {
-  "version": "0.22.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.22.0.apk",
-  "sha256": "189caa0f3501ac7211a8f7c4c60645abb7ef1bee70e5a4f94ba86d4531e07621",
-  "notes": "Новая ночь: Мамей пугается улитки и бежит под кровать, фонарик находится сразу, заслонку он открывает сам, прыгая по дверцам печки. «Прыг» светится там, куда можно залезть. В погреб теперь можно спуститься. День и вечер пока прежние, игра начнётся сначала.",
+  "version": "0.23.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.23.0.apk",
+  "sha256": "93e69384b002de257f3c296da350eede60ef38ef97e375a39a11ff6003104d60",
+  "notes": "Ночь переделана: кнопки есть только у того, что нужно сейчас. Мамей ищет, чем посветить, сам сдвигает занавеску, поддевает дверь на кухню на себя, а план печки лежит на самом верху этажерки. Прыжок в кухонную топку ведёт сразу в дымоход. Новые день и вечер до драников. Игра начнётся сначала.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.22.0-windows.zip",
-    "sha256": "0fac501795c84cca531e607aa553d30c11784fd4cb30be1dcbf4bc9fe6d1b97e"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.23.0-windows.zip",
+    "sha256": "fed3647f7768eff8158b0c56ddef355fdb5683491fec3d297818b943a58a4d01"
   }
 }
