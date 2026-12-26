@@ -1,10 +1,10 @@
 {
-  "version": "0.21.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.21.0.apk",
-  "sha256": "9a6693b3a7c5ee3e2f517f1ef765781e1fc7565263dac93da4a338e3a1088ee3",
-  "notes": "Вся первая глава: после сна начинается день. Следы сажи, чердак, керосин, погреб, часы и ложка, а вечером драники при луне. Большие вещи теперь помещаются в узелок.",
+  "version": "0.22.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.22.0.apk",
+  "sha256": "189caa0f3501ac7211a8f7c4c60645abb7ef1bee70e5a4f94ba86d4531e07621",
+  "notes": "Новая ночь: Мамей пугается улитки и бежит под кровать, фонарик находится сразу, заслонку он открывает сам, прыгая по дверцам печки. «Прыг» светится там, куда можно залезть. В погреб теперь можно спуститься. День и вечер пока прежние, игра начнётся сначала.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.21.0-windows.zip",
-    "sha256": "9f5e35a06a292d935b4ce82d9269f1ffbedf49aca7fd3e383d3ebf659e287fc0"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.22.0-windows.zip",
+    "sha256": "0fac501795c84cca531e607aa553d30c11784fd4cb30be1dcbf4bc9fe6d1b97e"
   }
 }
