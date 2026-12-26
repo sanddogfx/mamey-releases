@@ -1,10 +1,10 @@
 {
-  "version": "0.30.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.30.0.apk",
-  "sha256": "62272b6fe43d2637e668b3fd39295eea60d1b61f28ccc21703e53b01220f967c",
-  "notes": "На столах одна кнопка, у ближайшего. Печку можно пробовать растопить сколько угодно раз. Пачка газет лежит на полке, кочерга прислонена к печке, стул в зелёной комнате снова за столом. Окно над столом открывается только со стола.",
+  "version": "0.31.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.31.0.apk",
+  "sha256": "d13f704c0c0b6330d434025c3f6c151612cbdb2da2280176ee085b851a8e8c8c",
+  "notes": "Кухня перестроена: печка с белым дымоходом до потолка, полочки за жёлтой занавеской, труба ровно над печкой. Дверь в сени и входная дверь кирпично-коричневые.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.30.0-windows.zip",
-    "sha256": "62e5786fa8933bc19d2a0f594ddcc12474918cf70b6363aaa8839484deae383b"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.31.0-windows.zip",
+    "sha256": "2a14d14ade6ea6948f894e807041b05b39dc5330fe1b9e18b2f078234f81c7d6"
   }
 }
