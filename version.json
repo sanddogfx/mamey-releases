@@ -1,10 +1,10 @@
 {
-  "version": "0.25.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.25.0.apk",
-  "sha256": "a37e6f5001619f717be943a9f5de4ac12cf992cc012c754367a09cf63629b2e7",
-  "notes": "У печки в комнате всегда одна кнопка, топка стоит открытой, пока огонь не разгорится, потом её надо прикрыть. Газету на этажерке хорошо видно. Газету, тетрадь, клубок и крыло можно осмотреть заранее. Кочерга нужна, только когда попробовал дверь на кухню.",
+  "version": "0.26.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.26.0.apk",
+  "sha256": "e5a94357a49e9f2c3c531bf0546d3648503afcef323a4dcb5b32232b0ebf676a",
+  "notes": "Дрова, газету, тетрадь, клубок, кочергу, крыло и полено на кухне можно осмотреть всегда. Ящики открываются только со стола или с табуретки. Жучка не видно, пока не откроешь тумбочку. Шторки открываются всегда. Кнопки появляются только вплотную.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.25.0-windows.zip",
-    "sha256": "fb94ef80bbd7b4545f9d63b96566e8febd27fdb20c112cf0b610cbf5c78a3bbc"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.26.0-windows.zip",
+    "sha256": "5bf897143d2269a2a116c4bc90445f0b1447b169fd71554936634eb1dadd79ba"
   }
 }
