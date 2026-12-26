@@ -1,10 +1,10 @@
 {
-  "version": "0.20.4",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.20.4.apk",
-  "sha256": "1f69a58f173b801108b19bcbf51b3d40a490f88d1a0896669e2b7c22860626ac",
-  "notes": "Свет можно крутить самому: Меню, Для разработчика, Крутить свет. Сторона по кругу, высота, сила лучей, утро, день, вечер и ночь. Понравилось: нажми Запомнить.",
+  "version": "0.21.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.21.0.apk",
+  "sha256": "9a6693b3a7c5ee3e2f517f1ef765781e1fc7565263dac93da4a338e3a1088ee3",
+  "notes": "Вся первая глава: после сна начинается день. Следы сажи, чердак, керосин, погреб, часы и ложка, а вечером драники при луне. Большие вещи теперь помещаются в узелок.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.20.4-windows.zip",
-    "sha256": "82d484f51cf94fee8bb0dd4f2c2572d32f8d5ac8c3eff77716eef85262b95fda"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.21.0-windows.zip",
+    "sha256": "9f5e35a06a292d935b4ce82d9269f1ffbedf49aca7fd3e383d3ebf659e287fc0"
   }
 }
