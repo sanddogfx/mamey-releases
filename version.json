@@ -1,10 +1,10 @@
 {
-  "version": "0.24.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.24.0.apk",
-  "sha256": "8f07dfecdda4a85bb098ed09efc97a296e6de7af4ecc8858dc0687c05f3f6820",
-  "notes": "К заслонке по шагам, по одной кнопке. Ящики кухонного стола открываются только со стола, снизу дверцы и холодильник. Ночью на холодильник не запрыгнуть. Растопил: прикрой дверцу топки, занавески не нужны. Табуретка в зелёной комнате у тумбочки и окна.",
+  "version": "0.25.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.25.0.apk",
+  "sha256": "a37e6f5001619f717be943a9f5de4ac12cf992cc012c754367a09cf63629b2e7",
+  "notes": "У печки в комнате всегда одна кнопка, топка стоит открытой, пока огонь не разгорится, потом её надо прикрыть. Газету на этажерке хорошо видно. Газету, тетрадь, клубок и крыло можно осмотреть заранее. Кочерга нужна, только когда попробовал дверь на кухню.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.24.0-windows.zip",
-    "sha256": "9a66782fbd8ded1d48d6cda10fb9a9da2ad0f62a0e34a667fe3afcabc187c229"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.25.0-windows.zip",
+    "sha256": "fb94ef80bbd7b4545f9d63b96566e8febd27fdb20c112cf0b610cbf5c78a3bbc"
   }
 }
