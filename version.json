@@ -1,10 +1,10 @@
 {
-  "version": "0.27.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.27.0.apk",
-  "sha256": "a74a8197abd8723bb4c7b4fcccf4263d913e0bdf550e12456134c7a2628dcc52",
-  "notes": "Со стола открываются только ящики, дверцы только с пола. Газету можно осмотреть у нижней полки этажерки, тетрадь только у верхней. Ящик под радиолой больше не открывается.",
+  "version": "0.28.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.28.0.apk",
+  "sha256": "2511a6cdc4427ee67686315545faf1d890cf190c904be3731ad84ee1a2d213bf",
+  "notes": "У шкафа с пола открываются только нижние ящики, дверца только когда стоишь на выдвинутом ящике. Из двух ящиков открывается ближний. «Осмотреть» просто называет вещь. Жучок включаешь один раз, дальше он жужжит и разгорается сам.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.27.0-windows.zip",
-    "sha256": "12274700ea4a985c210fe2d53b92568c3ca01f4791fc6386289237a64e9875b7"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.28.0-windows.zip",
+    "sha256": "6c7c68532b7a8e9aad9da4bd7a3d1128b9a2e03bf52ac5877f39f3f7ea24b2e2"
   }
 }
