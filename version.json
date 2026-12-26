@@ -1,10 +1,10 @@
 {
-  "version": "0.28.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.28.0.apk",
-  "sha256": "2511a6cdc4427ee67686315545faf1d890cf190c904be3731ad84ee1a2d213bf",
-  "notes": "У шкафа с пола открываются только нижние ящики, дверца только когда стоишь на выдвинутом ящике. Из двух ящиков открывается ближний. «Осмотреть» просто называет вещь. Жучок включаешь один раз, дальше он жужжит и разгорается сам.",
+  "version": "0.29.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.29.0.apk",
+  "sha256": "61102e5ab5c7ad2f2b1c2ee9250f388b9e0fcd4a8ccc88d035a14f0ccfcaef99",
+  "notes": "Жучок всегда светит туда, куда смотрит Мамей. Окна над стульями в зелёной комнате всегда открыты. У печки на кухне стоят ведро и лопатка для сажи. Звёздочки теперь и над канистрой, и над клубком.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.28.0-windows.zip",
-    "sha256": "6c7c68532b7a8e9aad9da4bd7a3d1128b9a2e03bf52ac5877f39f3f7ea24b2e2"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.29.0-windows.zip",
+    "sha256": "cb30ec77100dbfd3bb03825751d02819c3d583383978dd5b48c1625ae7163469"
   }
 }
