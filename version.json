@@ -1,10 +1,10 @@
 {
-  "version": "0.23.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.23.0.apk",
-  "sha256": "93e69384b002de257f3c296da350eede60ef38ef97e375a39a11ff6003104d60",
-  "notes": "Ночь переделана: кнопки есть только у того, что нужно сейчас. Мамей ищет, чем посветить, сам сдвигает занавеску, поддевает дверь на кухню на себя, а план печки лежит на самом верху этажерки. Прыжок в кухонную топку ведёт сразу в дымоход. Новые день и вечер до драников. Игра начнётся сначала.",
+  "version": "0.24.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.24.0.apk",
+  "sha256": "8f07dfecdda4a85bb098ed09efc97a296e6de7af4ecc8858dc0687c05f3f6820",
+  "notes": "К заслонке по шагам, по одной кнопке. Ящики кухонного стола открываются только со стола, снизу дверцы и холодильник. Ночью на холодильник не запрыгнуть. Растопил: прикрой дверцу топки, занавески не нужны. Табуретка в зелёной комнате у тумбочки и окна.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.23.0-windows.zip",
-    "sha256": "fed3647f7768eff8158b0c56ddef355fdb5683491fec3d297818b943a58a4d01"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.24.0-windows.zip",
+    "sha256": "9a66782fbd8ded1d48d6cda10fb9a9da2ad0f62a0e34a667fe3afcabc187c229"
   }
 }
