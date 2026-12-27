@@ -1,10 +1,10 @@
 {
-  "version": "0.32.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.32.0.apk",
-  "sha256": "ced7771ba367f1de6ba8b4564b5558c0962ba78b95f2f6d1c3fecff09a1db3ae",
-  "notes": "Весь дом теперь в настоящих размерах: комнаты, кухня, сени, чулан, двери, крыша и чердак. Холодильник у двери в сени, на него попадают по часам и через кровать. За трубой комнатной печки щель. Глава начнётся сначала.",
+  "version": "0.33.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.33.0.apk",
+  "sha256": "d39ccfaf24789c7a3c90d93fb8618d03f069491784122b0f185c3b2539178264",
+  "notes": "Новые предметы в розовой и зелёной комнатах: кровати с подушками, телевизор на тумбе, шкаф, стулья, двери, половики",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.32.0-windows.zip",
-    "sha256": "38d60e89948ee8f336eee9610f06b83043ac3327659f7dcb0b29bdd4f25b33a7"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.33.0-windows.zip",
+    "sha256": "94d6ae6fd77758503ff2a970c04bcb322a65f5e01a38222809953bf10ef2de51"
   }
 }
