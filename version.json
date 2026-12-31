@@ -1,10 +1,10 @@
 {
-  "version": "0.34.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.34.0.apk",
-  "sha256": "bec553ae71c0ecfd44656e1da2967b6e8c7b47b99d60fabd7ec5dff1459b132d",
-  "notes": "Вернулись жёлтая занавеска, картины, половики, цвет дверей, белая дверь и книги; колотые поленья; кирпич внутри печи; с жучком Мамей поворачивается свободно",
+  "version": "0.35.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.35.0.apk",
+  "sha256": "9ee54a40aff0b878ae29d577a8fe4f7eab4c8500292c15add398d7f289e064a0",
+  "notes": "Новый свет: ночь темнее, окна светлее, дымка вглубь, луна светит на пол, свет и тени на мебели; обои на кухне светлее; вокруг Мамея с жучком темнее",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.34.0-windows.zip",
-    "sha256": "b3f629171534ffbc228942b1877861b979e0f968adef21f740275487c45915b3"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.35.0-windows.zip",
+    "sha256": "92cca118e17a5caa8759ea82e8fa9e13a4f2e3a6479310b1d98a829a06ab6a73"
   }
 }
