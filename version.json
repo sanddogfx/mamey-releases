@@ -1,10 +1,10 @@
 {
-  "version": "0.33.0",
-  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.33.0.apk",
-  "sha256": "d39ccfaf24789c7a3c90d93fb8618d03f069491784122b0f185c3b2539178264",
-  "notes": "Новые предметы в розовой и зелёной комнатах: кровати с подушками, телевизор на тумбе, шкаф, стулья, двери, половики",
+  "version": "0.34.0",
+  "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/mamey-0.34.0.apk",
+  "sha256": "bec553ae71c0ecfd44656e1da2967b6e8c7b47b99d60fabd7ec5dff1459b132d",
+  "notes": "Вернулись жёлтая занавеска, картины, половики, цвет дверей, белая дверь и книги; колотые поленья; кирпич внутри печи; с жучком Мамей поворачивается свободно",
   "windows": {
-    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.33.0-windows.zip",
-    "sha256": "94d6ae6fd77758503ff2a970c04bcb322a65f5e01a38222809953bf10ef2de51"
+    "url": "https://raw.githubusercontent.com/sanddogfx/mamey-releases/main/Mamey-0.34.0-windows.zip",
+    "sha256": "b3f629171534ffbc228942b1877861b979e0f968adef21f740275487c45915b3"
   }
 }
